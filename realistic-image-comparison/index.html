@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Generation Comparison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Comparing Different Ways to Generate Realistic Images</h1>
+        <p>VAE vs GAN vs Diffusion</p>
+    </header>
+
+    <section class="intro">
+        <h2>Project Objective</h2>
+        <p>
+            This project compares the outputs produced by three popular
+            image generation techniques: Variational Autoencoders (VAE),
+            Generative Adversarial Networks (GAN), and Diffusion Models.
+        </p>
+    </section>
+
+    <section class="comparison">
+
+        <div class="card">
+            <h3>VAE</h3>
+            <img src="outputs/VAE.png" alt="VAE Output">
+            <p>Smoother but slightly blurry output.</p>
+        </div>
+
+        <div class="card">
+            <h3>GAN</h3>
+            <img src="outputs/GAN.png" alt="GAN Output">
+            <p>Sharper and more realistic than VAE.</p>
+        </div>
+
+        <div class="card">
+            <h3>Diffusion</h3>
+            <img src="outputs/Diffusion.png" alt="Diffusion Output">
+            <p>Produces the most realistic and detailed image.</p>
+        </div>
+
+    </section>
+
+    <section class="result">
+        <h2>Conclusion</h2>
+        <p>
+            Diffusion models generally generate the most realistic images,
+            while GANs provide a good balance between image quality and speed.
+        </p>
+    </section>
+
+</body>
+</html>
